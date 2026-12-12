@@ -67,7 +67,7 @@ The global Security & Governance Center market (spanning Governance, Risk & Comp
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars_Count (descending):
+Sorted by GitHub_Stars_Count (descending):
 
 - **[Trivy (`aquasecurity/trivy`)](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive vulnerability, IaC misconfiguration, secret, and SBOM compliance scanner across repositories, containers, and Kubernetes clusters.
